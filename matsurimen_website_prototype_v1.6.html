@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MATSURI MEN 大人のスピ活 | 神社仏閣の旅へ</title>
+<meta name="description" content="MATSURI MEN チャンネル【大人のスピ活】公式サイト。神社仏閣の本物の魅力を、人生経験豊富な大人へ。毎日の参拝、200ヶ所超の経験で、日本の聖地をお伝えします。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@300;400;500;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --color-bg: #0a0a0a;
+  --color-bg-soft: #14110d;
+  --color-paper: #f4ede0;
+  --color-paper-warm: #ebe1cc;
+  --color-ink: #1a1612;
+  --color-vermillion: #b22222;
+  --color-vermillion-deep: #8b0000;
+  --color-gold: #c9a961;
+  --color-gold-bright: #d4b970;
+  --color-sumi: #2c2620;
+  --color-sumi-soft: #4a3f33;
+  --color-mist: rgba(244, 237, 224, 0.05);
+  --color-mist-strong: rgba(244, 237, 224, 0.12);
+  --font-display: 'Shippori Mincho', 'Noto Serif JP', serif;
+  --font-body: 'Noto Serif JP', serif;
+  --font-en: 'Cormorant Garamond', serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-paper);
+  line-height: 1.7;
+  overflow-x: hidden;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(178, 34, 34, 0.03), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(201, 169, 97, 0.03), transparent 40%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' /%3E%3CfeColorMatrix values='0 0 0 0 0.05 0 0 0 0 0.04 0 0 0 0 0.03 0 0 0 0.4 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' /%3E%3C/svg%3E");
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 2;
+  mix-blend-mode: overlay;
+}
+
+/* ヘッダー */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 20px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to bottom, rgba(10, 10, 10, 0.95), rgba(10, 10, 10, 0.4) 80%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-mark {
+  width: 48px;
+  height: 48px;
+  position: relative;
+  border: 1px solid var(--color-gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+}
+
+.logo-mark svg {
+  width: 70%;
+  height: 70%;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.logo-jp {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  color: var(--color-paper);
+  line-height: 1;
+}
+
+.logo-tagline {
+  font-family: var(--font-display);
+  font-size: 10px;
+  letter-spacing: 0.4em;
+  color: var(--color-vermillion);
+  font-weight: 500;
+}
+
+.logo-en {
+  font-family: var(--font-en);
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+nav a {
+  color: var(--color-paper);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  font-weight: 400;
+  position: relative;
+  padding: 4px 0;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 1px;
+  background: var(--color-gold);
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--color-gold);
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.lang-switch {
+  display: flex;
+  gap: 0;
+  align-items: center;
+  border: 1px solid rgba(201, 169, 97, 0.3);
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.lang-switch button {
+  background: none;
+  border: none;
+  color: var(--color-paper);
+  font-family: var(--font-en);
+  font-size: 12px;
+  padding: 6px 14px;
+  cursor: pointer;
+  letter-spacing: 0.15em;
+  transition: all 0.3s ease;
+}
+
+.lang-switch button.active {
+  background: var(--color-gold);
+  color: var(--color-ink);
+}
+
+/* ヒーロー */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 120px 48px 80px;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse at center top, rgba(178, 34, 34, 0.15), transparent 60%),
+    radial-gradient(ellipse at center bottom, rgba(20, 17, 13, 1), transparent 100%),
+    linear-gradient(180deg, rgba(20, 17, 13, 0.4) 0%, rgba(10, 10, 10, 1) 100%);
+}
+
+.torii-silhouette {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 800px;
+  opacity: 0.08;
+  z-index: 1;
+}
+
+.torii-silhouette svg {
+  width: 100%;
+  height: auto;
+}
+
+.vertical-text {
+  position: absolute;
+  writing-mode: vertical-rl;
+  font-family: var(--font-display);
+  color: var(--color-mist-strong);
+  font-size: 14px;
+  letter-spacing: 0.5em;
+  font-weight: 400;
+}
+
+.vertical-text.left {
+  top: 50%;
+  left: 48px;
+  transform: translateY(-50%);
+}
+
+.vertical-text.right {
+  top: 50%;
+  right: 48px;
+  transform: translateY(-50%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  max-width: 1100px;
+  animation: heroFadeIn 1.8s ease-out;
+}
+
+@keyframes heroFadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 「大人のスピ活」バッジ */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 24px;
+  border: 1px solid var(--color-vermillion);
+  background: rgba(178, 34, 34, 0.1);
+  margin-bottom: 32px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.4em;
+  color: var(--color-vermillion);
+}
+
+.hero-badge::before,
+.hero-badge::after {
+  content: '◆';
+  font-size: 8px;
+  color: var(--color-vermillion);
+}
+
+.hero-eyebrow {
+  font-family: var(--font-en);
+  font-size: 13px;
+  letter-spacing: 0.6em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  margin-bottom: 32px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hero-eyebrow::before,
+.hero-eyebrow::after {
+  content: '';
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  background: var(--color-gold);
+  vertical-align: middle;
+  margin: 0 20px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 8vw, 120px);
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 24px;
+  letter-spacing: 0.08em;
+  color: var(--color-paper);
+}
+
+.hero-title .accent {
+  color: var(--color-vermillion);
+  font-weight: 800;
+}
+
+.hero-subtitle-en {
+  font-family: var(--font-en);
+  font-size: clamp(20px, 2.2vw, 32px);
+  font-style: italic;
+  color: var(--color-gold);
+  letter-spacing: 0.15em;
+  margin-bottom: 16px;
+  font-weight: 300;
+}
+
+.hero-channel-name {
+  font-family: var(--font-display);
+  font-size: 14px;
+  letter-spacing: 0.3em;
+  color: var(--color-paper-warm);
+  margin-bottom: 56px;
+  font-weight: 400;
+}
+
+.hero-channel-name .bracket {
+  color: var(--color-vermillion);
+  font-weight: 600;
+}
+
+.hero-message {
+  max-width: 640px;
+  margin: 0 auto 64px;
+  padding: 32px 0;
+  position: relative;
+}
+
+.hero-message::before,
+.hero-message::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.hero-message::before { top: 0; }
+.hero-message::after { bottom: 0; }
+
+.hero-message p {
+  font-family: var(--font-display);
+  font-size: clamp(15px, 1.4vw, 18px);
+  line-height: 2.4;
+  color: var(--color-paper-warm);
+  font-weight: 400;
+}
+
+.hero-message p + p {
+  margin-top: 8px;
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 40px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  letter-spacing: 0.3em;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-button.primary {
+  background: var(--color-vermillion);
+  color: var(--color-paper);
+  border: 1px solid var(--color-vermillion);
+}
+
+.cta-button.primary:hover {
+  background: var(--color-vermillion-deep);
+  border-color: var(--color-vermillion-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(178, 34, 34, 0.3);
+}
+
+.cta-button.secondary {
+  background: transparent;
+  color: var(--color-paper);
+  border: 1px solid var(--color-gold);
+}
+
+.cta-button.secondary:hover {
+  background: var(--color-gold);
+  color: var(--color-ink);
+  transform: translateY(-2px);
+}
+
+.cta-button .arrow {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover .arrow {
+  transform: translateX(6px);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-gold);
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+.scroll-line {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--color-gold), transparent);
+}
+
+/* セクション共通 */
+section {
+  padding: 120px 48px;
+  position: relative;
+  z-index: 10;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.section-eyebrow {
+  font-family: var(--font-en);
+  font-size: 12px;
+  letter-spacing: 0.5em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  color: var(--color-paper);
+  margin-bottom: 16px;
+}
+
+.section-title .vermillion {
+  color: var(--color-vermillion);
+}
+
+.section-subtitle {
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.15em;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.9;
+}
+
+/* About */
+.about {
+  background: var(--color-bg);
+  position: relative;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-frame {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(201, 169, 97, 0.3);
+}
+
+.about-frame::before {
+  content: '';
+  position: absolute;
+  inset: 16px;
+  border: 1px solid rgba(201, 169, 97, 0.15);
+}
+
+.about-emblem {
+  width: 80%;
+  position: relative;
+  z-index: 2;
+}
+
+.about-content .label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.5em;
+  color: var(--color-vermillion);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.about-content h3 {
+  font-family: var(--font-display);
+  font-size: 14px;
+  letter-spacing: 0.4em;
+  color: var(--color-gold);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.about-content h2 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.3;
+  margin-bottom: 32px;
+  color: var(--color-paper);
+}
+
+.about-content p {
+  font-family: var(--font-display);
+  font-size: 15px;
+  line-height: 2.1;
+  color: var(--color-paper-warm);
+  margin-bottom: 20px;
+  letter-spacing: 0.05em;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(201, 169, 97, 0.2);
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--color-vermillion);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--color-paper-warm);
+}
+
+/* 「大人のスピ活」セクション */
+.spikatsu {
+  background: var(--color-bg-soft);
+  position: relative;
+  padding: 100px 48px;
+  text-align: center;
+}
+
+.spikatsu::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.spikatsu::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.spikatsu-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.spikatsu-mark {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.6em;
+  color: var(--color-vermillion);
+  margin-bottom: 32px;
+  font-weight: 600;
+}
+
+.spikatsu-title {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 6vw, 80px);
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  line-height: 1.2;
+  color: var(--color-paper);
+  margin-bottom: 32px;
+}
+
+.spikatsu-title .accent {
+  color: var(--color-vermillion);
+}
+
+.spikatsu-divider {
+  width: 60px;
+  height: 1px;
+  background: var(--color-gold);
+  margin: 0 auto 32px;
+}
+
+.spikatsu-description {
+  font-family: var(--font-display);
+  font-size: 17px;
+  line-height: 2.2;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.08em;
+  margin-bottom: 48px;
+  font-weight: 400;
+}
+
+.spikatsu-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.feature-item {
+  text-align: center;
+  padding: 32px 24px;
+  border: 1px solid rgba(201, 169, 97, 0.2);
+  transition: all 0.4s ease;
+}
+
+.feature-item:hover {
+  border-color: var(--color-gold);
+  background: rgba(201, 169, 97, 0.05);
+}
+
+.feature-icon {
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: var(--color-vermillion);
+  margin-bottom: 16px;
+}
+
+.feature-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--color-paper);
+  margin-bottom: 12px;
+}
+
+.feature-desc {
+  font-family: var(--font-display);
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.05em;
+}
+
+/* 神社図鑑 */
+.shrines {
+  background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-bg-soft) 50%, var(--color-bg) 100%);
+  position: relative;
+}
+
+.shrines-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.shrine-card {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--color-sumi);
+  border: 1px solid rgba(201, 169, 97, 0.15);
+  transition: all 0.5s ease;
+}
+
+.shrine-card:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.shrine-card-bg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.4;
+  transition: opacity 0.5s ease;
+}
+
+.shrine-card:hover .shrine-card-bg {
+  opacity: 0.6;
+}
+
+.shrine-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 30%, rgba(10, 10, 10, 0.95) 100%);
+  z-index: 1;
+}
+
+.shrine-card-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 32px 28px;
+  z-index: 2;
+}
+
+.shrine-rank {
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.4em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.shrine-name {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  color: var(--color-paper);
+  margin-bottom: 8px;
+}
+
+.shrine-name-en {
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-style: italic;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.15em;
+  margin-bottom: 16px;
+}
+
+.shrine-description {
+  font-family: var(--font-display);
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.05em;
+  opacity: 0;
+  max-height: 0;
+  transition: all 0.5s ease;
+  overflow: hidden;
+}
+
+.shrine-card:hover .shrine-description {
+  opacity: 1;
+  max-height: 100px;
+  margin-top: 8px;
+}
+
+.shrine-tag {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  color: var(--color-vermillion);
+  padding: 4px 12px;
+  border: 1px solid var(--color-vermillion);
+  margin-top: 16px;
+}
+
+/* 動画ライブラリ */
+.videos {
+  background: var(--color-bg);
+  overflow: hidden;
+}
+
+.featured-video {
+  max-width: 1100px;
+  margin: 0 auto 80px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.video-thumbnail {
+  position: relative;
+  aspect-ratio: 16/9;
+  background: var(--color-sumi);
+  overflow: hidden;
+  border: 1px solid rgba(201, 169, 97, 0.3);
+  cursor: pointer;
+}
+
+.video-thumbnail::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 50% 50%, rgba(178, 34, 34, 0.3), transparent 70%),
+    linear-gradient(135deg, var(--color-sumi) 0%, var(--color-vermillion-deep) 100%);
+  opacity: 0.8;
+}
+
+.video-thumbnail::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.8' /%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.05 0 0 0 0 0.02 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' /%3E%3C/svg%3E");
+  opacity: 0.4;
+  mix-blend-mode: overlay;
+}
+
+.video-play-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.play-circle {
+  width: 80px;
+  height: 80px;
+  border: 1px solid var(--color-gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+}
+
+.video-thumbnail:hover .play-circle {
+  background: var(--color-vermillion);
+  border-color: var(--color-vermillion);
+  transform: scale(1.1);
+}
+
+.play-icon {
+  width: 24px;
+  height: 24px;
+  fill: var(--color-paper);
+  margin-left: 4px;
+}
+
+.video-views {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  padding: 8px 16px;
+  font-family: var(--font-en);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-gold);
+  letter-spacing: 0.1em;
+  z-index: 3;
+  border: 1px solid rgba(201, 169, 97, 0.4);
+}
+
+.video-views span {
+  color: var(--color-paper);
+  font-size: 10px;
+  margin-left: 4px;
+  letter-spacing: 0.2em;
+}
+
+.video-info h3 {
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 0.4em;
+  color: var(--color-gold);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.video-info h2 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 24px;
+  color: var(--color-paper);
+}
+
+.video-info p {
+  font-family: var(--font-display);
+  font-size: 15px;
+  line-height: 2;
+  color: var(--color-paper-warm);
+  margin-bottom: 32px;
+  letter-spacing: 0.05em;
+}
+
+.video-meta {
+  display: flex;
+  gap: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(201, 169, 97, 0.2);
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.meta-label {
+  font-family: var(--font-en);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+}
+
+.meta-value {
+  font-family: var(--font-display);
+  font-size: 16px;
+  color: var(--color-paper);
+  font-weight: 500;
+}
+
+.video-series {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.series-card {
+  background: var(--color-bg-soft);
+  border: 1px solid rgba(201, 169, 97, 0.2);
+  padding: 32px 24px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.series-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--color-vermillion);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.series-card:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+}
+
+.series-card:hover::before {
+  transform: scaleX(1);
+}
+
+.series-number {
+  font-family: var(--font-en);
+  font-size: 48px;
+  font-weight: 300;
+  color: var(--color-gold);
+  line-height: 1;
+  margin-bottom: 24px;
+  font-style: italic;
+}
+
+.series-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+  color: var(--color-paper);
+}
+
+.series-desc {
+  font-family: var(--font-display);
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.05em;
+}
+
+/* Philosophy */
+.philosophy {
+  padding: 160px 48px;
+  background: var(--color-bg);
+  text-align: center;
+  position: relative;
+}
+
+.philosophy::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(178, 34, 34, 0.08), transparent 60%);
+  pointer-events: none;
+}
+
+.philosophy-mark {
+  font-family: var(--font-display);
+  font-size: 80px;
+  color: var(--color-vermillion);
+  line-height: 1;
+  margin-bottom: 32px;
+  opacity: 0.6;
+}
+
+.philosophy-quote {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.1em;
+  max-width: 900px;
+  margin: 0 auto;
+  color: var(--color-paper);
+}
+
+.philosophy-quote .accent {
+  color: var(--color-vermillion);
+}
+
+.philosophy-attribution {
+  margin-top: 48px;
+  font-family: var(--font-en);
+  font-size: 13px;
+  letter-spacing: 0.4em;
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+/* ブログ */
+.blog {
+  background: var(--color-bg);
+}
+
+.blog-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.blog-card {
+  border: 1px solid rgba(201, 169, 97, 0.2);
+  padding: 0;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card:hover {
+  border-color: var(--color-gold);
+}
+
+.blog-image {
+  aspect-ratio: 16/10;
+  background: linear-gradient(135deg, var(--color-sumi) 0%, var(--color-vermillion-deep) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.blog-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.7' /%3E%3CfeColorMatrix values='0 0 0 0 0.05 0 0 0 0 0.03 0 0 0 0 0.02 0 0 0 0.4 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' /%3E%3C/svg%3E");
+  opacity: 0.5;
+  mix-blend-mode: overlay;
+}
+
+.blog-content {
+  padding: 32px 28px;
+}
+
+.blog-date {
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-style: italic;
+}
+
+.blog-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  color: var(--color-paper);
+}
+
+.blog-excerpt {
+  font-family: var(--font-display);
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.05em;
+}
+
+.blog-read-more {
+  margin-top: 24px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  color: var(--color-vermillion);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+/* CTA */
+.cta-section {
+  background: var(--color-bg-soft);
+  text-align: center;
+  padding: 140px 48px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.cta-section::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.cta-section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.5vw, 56px);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 24px;
+  color: var(--color-paper);
+}
+
+.cta-section p {
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 2;
+  color: var(--color-paper-warm);
+  max-width: 600px;
+  margin: 0 auto 48px;
+  letter-spacing: 0.05em;
+}
+
+/* フッター */
+footer {
+  background: var(--color-bg);
+  padding: 80px 48px 40px;
+  border-top: 1px solid rgba(201, 169, 97, 0.15);
+  position: relative;
+  z-index: 10;
+}
+
+.footer-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.footer-brand h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  margin-bottom: 8px;
+  color: var(--color-paper);
+}
+
+.footer-brand .footer-tagline {
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 0.4em;
+  color: var(--color-vermillion);
+  margin-bottom: 16px;
+}
+
+.footer-brand p {
+  font-family: var(--font-display);
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--color-paper-warm);
+  letter-spacing: 0.05em;
+  margin-bottom: 24px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 16px;
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(201, 169, 97, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-family: var(--font-en);
+  font-style: italic;
+}
+
+.social-link:hover {
+  background: var(--color-gold);
+  color: var(--color-ink);
+  transform: translateY(-2px);
+}
+
+.footer-col h4 {
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  color: var(--color-gold);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 12px;
+}
+
+.footer-col a {
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: var(--color-paper-warm);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  transition: color 0.3s ease;
+}
+
+.footer-col a:hover {
+  color: var(--color-gold);
+}
+
+.footer-bottom {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding-top: 32px;
+  border-top: 1px solid rgba(201, 169, 97, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--color-paper-warm);
+  font-style: italic;
+}
+
+/* レスポンシブ */
+@media (max-width: 968px) {
+  header { padding: 16px 24px; }
+  .logo-text { display: none; }
+  .logo-jp { font-size: 14px; }
+  nav ul { display: none; }
+  .vertical-text { display: none; }
+  .hero { padding: 100px 24px 60px; }
+  section { padding: 80px 24px; }
+  .about-container { grid-template-columns: 1fr; gap: 48px; }
+  .shrines-grid { grid-template-columns: 1fr; }
+  .featured-video { grid-template-columns: 1fr; gap: 32px; }
+  .video-series { grid-template-columns: repeat(2, 1fr); }
+  .blog-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+  .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+  .hero-cta-group { flex-direction: column; align-items: center; }
+  .spikatsu-features { grid-template-columns: 1fr; gap: 24px; }
+}
+
+@media (max-width: 600px) {
+  .hero-message { padding: 24px 0; }
+  .about-stats { grid-template-columns: 1fr; gap: 16px; }
+  .video-series { grid-template-columns: 1fr; }
+  .video-meta { flex-direction: column; gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+        <!-- 背景の鳥居 -->
+        <g opacity="0.25">
+          <rect x="8" y="14" width="44" height="3" fill="#b22222"/>
+          <rect x="6" y="10" width="48" height="4" fill="#b22222"/>
+          <rect x="12" y="17" width="2" height="30" fill="#b22222"/>
+          <rect x="46" y="17" width="2" height="30" fill="#b22222"/>
+        </g>
+        <!-- 左の人(社長:墨色着物) -->
+        <g>
+          <!-- 頭 -->
+          <circle cx="22" cy="26" r="4" fill="#f4ede0"/>
+          <!-- 髪 -->
+          <path d="M 18 24 Q 22 21 26 24 L 26 26 L 18 26 Z" fill="#1a1612"/>
+          <!-- 着物(墨色) -->
+          <path d="M 16 32 L 28 32 L 30 48 L 14 48 Z" fill="#2c2620"/>
+          <!-- 襟(白) -->
+          <path d="M 20 32 L 22 38 L 24 32 Z" fill="#f4ede0"/>
+          <!-- 帯(金) -->
+          <rect x="15" y="39" width="14" height="2" fill="#c9a961"/>
+        </g>
+        <!-- 右の人(久保さん:朱色着物) -->
+        <g>
+          <!-- 頭 -->
+          <circle cx="38" cy="26" r="4" fill="#f4ede0"/>
+          <!-- 髪 -->
+          <path d="M 34 24 Q 38 21 42 24 L 42 26 L 34 26 Z" fill="#1a1612"/>
+          <!-- 着物(深朱色) -->
+          <path d="M 32 32 L 44 32 L 46 48 L 30 48 Z" fill="#8b0000"/>
+          <!-- 襟(白) -->
+          <path d="M 36 32 L 38 38 L 40 32 Z" fill="#f4ede0"/>
+          <!-- 帯(金) -->
+          <rect x="31" y="39" width="14" height="2" fill="#c9a961"/>
+        </g>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <div class="logo-jp">マツリメン</div>
+      <div class="logo-tagline">大人のスピ活</div>
+    </div>
+  </div>
+  
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#spikatsu">大人のスピ活</a></li>
+      <li><a href="#shrines">神社図鑑</a></li>
+      <li><a href="#videos">動画</a></li>
+      <li><a href="#blog">参拝記</a></li>
+      <li>
+        <div class="lang-switch">
+          <button class="active">JA</button>
+          <button>EN</button>
+        </div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  
+  <div class="vertical-text left">神様に呼ばれた人へ</div>
+  <div class="vertical-text right">歩を、止めなかった人へ</div>
+  
+  <div class="torii-silhouette">
+    <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+      <rect x="100" y="120" width="600" height="40" fill="#b22222"/>
+      <rect x="60" y="80" width="680" height="50" fill="#b22222"/>
+      <rect x="170" y="150" width="35" height="450" fill="#b22222"/>
+      <rect x="595" y="150" width="35" height="450" fill="#b22222"/>
+      <rect x="280" y="280" width="240" height="20" fill="#b22222"/>
+    </svg>
+  </div>
+  
+  <div class="hero-content">
+    <div class="hero-badge">大人のスピ活</div>
+    
+    <div class="hero-eyebrow">Sacred Japan Channel</div>
+    
+    <h1 class="hero-title">
+      神様に<span class="accent">呼ばれた</span>人へ
+    </h1>
+    
+    <p class="hero-subtitle-en">A Journey to Japan's Sacred Sites</p>
+    
+    <p class="hero-channel-name">
+      MATSURI MEN チャンネル<span class="bracket">【</span>大人のスピ活<span class="bracket">】</span>
+    </p>
+    
+    <div class="hero-message">
+      <p>祈り続けることが、人生そのもの。</p>
+      <p>歩を、止めなかった人だけが、辿り着く。</p>
+    </div>
+    
+    <div class="hero-cta-group">
+      <a href="https://www.youtube.com/@Matsuri_men_spikatsu" target="_blank" class="cta-button primary">
+        YouTubeで見る <span class="arrow">→</span>
+      </a>
+      <a href="#shrines" class="cta-button secondary">
+        神社を巡る <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+  
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-container">
+    <div class="about-visual">
+      <div class="about-frame"></div>
+      <svg class="about-emblem" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+        <!-- 背景:桜の薄い装飾 -->
+        <g opacity="0.08">
+          <circle cx="60" cy="80" r="3" fill="#b22222"/>
+          <circle cx="55" cy="85" r="3" fill="#b22222"/>
+          <circle cx="65" cy="85" r="3" fill="#b22222"/>
+          <circle cx="60" cy="90" r="3" fill="#b22222"/>
+          <circle cx="340" cy="100" r="3" fill="#b22222"/>
+          <circle cx="335" cy="105" r="3" fill="#b22222"/>
+          <circle cx="345" cy="105" r="3" fill="#b22222"/>
+          <circle cx="340" cy="110" r="3" fill="#b22222"/>
+          <circle cx="80" cy="420" r="3" fill="#b22222"/>
+          <circle cx="320" cy="430" r="3" fill="#b22222"/>
+        </g>
+        
+        <!-- 背景:大きな鳥居(薄く) -->
+        <g opacity="0.15">
+          <rect x="60" y="120" width="280" height="14" fill="#b22222"/>
+          <rect x="40" y="100" width="320" height="20" fill="#b22222"/>
+          <rect x="80" y="134" width="10" height="280" fill="#b22222"/>
+          <rect x="310" y="134" width="10" height="280" fill="#b22222"/>
+          <rect x="175" y="200" width="50" height="6" fill="#b22222"/>
+        </g>
+        
+        <!-- 背景:寺院の屋根シルエット(下部) -->
+        <g opacity="0.12">
+          <path d="M 100 410 L 200 380 L 300 410 L 300 425 L 100 425 Z" fill="#1a1612"/>
+        </g>
+        
+        <!-- ========== 左の人(社長) ========== -->
+        <g>
+          <!-- 影 -->
+          <ellipse cx="140" cy="415" rx="38" ry="5" fill="#000" opacity="0.3"/>
+          
+          <!-- 頭 -->
+          <ellipse cx="140" cy="190" rx="22" ry="26" fill="#f4ede0"/>
+          
+          <!-- 髪 -->
+          <path d="M 118 180 Q 120 160 140 158 Q 160 160 162 180 L 162 192 Q 158 184 140 184 Q 122 184 118 192 Z" fill="#1a1612"/>
+          <!-- 髪のサイド -->
+          <path d="M 118 188 L 116 200 L 119 200 Z" fill="#1a1612"/>
+          <path d="M 162 188 L 164 200 L 161 200 Z" fill="#1a1612"/>
+          
+          <!-- 顔の詳細(目) -->
+          <ellipse cx="132" cy="194" rx="2" ry="1.5" fill="#1a1612"/>
+          <ellipse cx="148" cy="194" rx="2" ry="1.5" fill="#1a1612"/>
+          
+          <!-- 眉 -->
+          <path d="M 128 188 L 136 187" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          <path d="M 144 187 L 152 188" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          
+          <!-- 口(微笑み) -->
+          <path d="M 135 205 Q 140 207 145 205" stroke="#1a1612" stroke-width="1.2" fill="none"/>
+          
+          <!-- 首 -->
+          <rect x="135" y="214" width="10" height="8" fill="#f4ede0"/>
+          
+          <!-- 着物(墨色) -->
+          <!-- 肩から胸 -->
+          <path d="M 105 222 L 175 222 L 178 245 L 102 245 Z" fill="#2c2620"/>
+          <!-- 胴体 -->
+          <path d="M 102 245 L 178 245 L 184 410 L 96 410 Z" fill="#2c2620"/>
+          
+          <!-- 着物の合わせ(襟) -->
+          <path d="M 130 222 L 140 270 L 150 222 Z" fill="#f4ede0"/>
+          <!-- 襟の縁 -->
+          <path d="M 130 222 L 140 270" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          <path d="M 140 270 L 150 222" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          
+          <!-- 帯(金色) -->
+          <rect x="100" y="305" width="80" height="14" fill="#c9a961"/>
+          <rect x="100" y="305" width="80" height="2" fill="#8b6914"/>
+          <rect x="100" y="317" width="80" height="2" fill="#8b6914"/>
+          
+          <!-- 帯の結び目 -->
+          <rect x="135" y="318" width="10" height="8" fill="#b8941f"/>
+          
+          <!-- 袖 -->
+          <path d="M 105 230 L 80 270 L 78 320 L 95 325 L 100 280 Z" fill="#1a1612"/>
+          <path d="M 175 230 L 200 270 L 202 320 L 185 325 L 180 280 Z" fill="#1a1612"/>
+          
+          <!-- 着物の模様(波線) -->
+          <path d="M 110 360 Q 120 358 130 360 T 150 360 T 170 360" stroke="#4a3f33" stroke-width="1" fill="none" opacity="0.6"/>
+          <path d="M 110 380 Q 120 378 130 380 T 150 380 T 170 380" stroke="#4a3f33" stroke-width="1" fill="none" opacity="0.6"/>
+        </g>
+        
+        <!-- ========== 右の人(久保智也氏) ========== -->
+        <g>
+          <!-- 影 -->
+          <ellipse cx="260" cy="415" rx="38" ry="5" fill="#000" opacity="0.3"/>
+          
+          <!-- 頭 -->
+          <ellipse cx="260" cy="190" rx="22" ry="26" fill="#f4ede0"/>
+          
+          <!-- 髪 -->
+          <path d="M 238 180 Q 240 160 260 158 Q 280 160 282 180 L 282 192 Q 278 184 260 184 Q 242 184 238 192 Z" fill="#1a1612"/>
+          <!-- 髪のサイド -->
+          <path d="M 238 188 L 236 200 L 239 200 Z" fill="#1a1612"/>
+          <path d="M 282 188 L 284 200 L 281 200 Z" fill="#1a1612"/>
+          
+          <!-- 顔の詳細(目) -->
+          <ellipse cx="252" cy="194" rx="2" ry="1.5" fill="#1a1612"/>
+          <ellipse cx="268" cy="194" rx="2" ry="1.5" fill="#1a1612"/>
+          
+          <!-- 眉 -->
+          <path d="M 248 188 L 256 187" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          <path d="M 264 187 L 272 188" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          
+          <!-- 口(微笑み) -->
+          <path d="M 255 205 Q 260 207 265 205" stroke="#1a1612" stroke-width="1.2" fill="none"/>
+          
+          <!-- 首 -->
+          <rect x="255" y="214" width="10" height="8" fill="#f4ede0"/>
+          
+          <!-- 着物(深朱色) -->
+          <!-- 肩から胸 -->
+          <path d="M 225 222 L 295 222 L 298 245 L 222 245 Z" fill="#8b0000"/>
+          <!-- 胴体 -->
+          <path d="M 222 245 L 298 245 L 304 410 L 216 410 Z" fill="#8b0000"/>
+          
+          <!-- 着物の合わせ(襟) -->
+          <path d="M 250 222 L 260 270 L 270 222 Z" fill="#f4ede0"/>
+          <!-- 襟の縁 -->
+          <path d="M 250 222 L 260 270" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          <path d="M 260 270 L 270 222" stroke="#1a1612" stroke-width="1.5" fill="none"/>
+          
+          <!-- 帯(金色) -->
+          <rect x="220" y="305" width="80" height="14" fill="#c9a961"/>
+          <rect x="220" y="305" width="80" height="2" fill="#8b6914"/>
+          <rect x="220" y="317" width="80" height="2" fill="#8b6914"/>
+          
+          <!-- 帯の結び目 -->
+          <rect x="255" y="318" width="10" height="8" fill="#b8941f"/>
+          
+          <!-- 袖 -->
+          <path d="M 225 230 L 200 270 L 198 320 L 215 325 L 220 280 Z" fill="#5e0000"/>
+          <path d="M 295 230 L 320 270 L 322 320 L 305 325 L 300 280 Z" fill="#5e0000"/>
+          
+          <!-- 着物の模様(波線) -->
+          <path d="M 230 360 Q 240 358 250 360 T 270 360 T 290 360" stroke="#3a0000" stroke-width="1" fill="none" opacity="0.6"/>
+          <path d="M 230 380 Q 240 378 250 380 T 270 380 T 290 380" stroke="#3a0000" stroke-width="1" fill="none" opacity="0.6"/>
+        </g>
+        
+        <!-- ロゴ文字 -->
+        <text x="200" y="460" font-family="serif" font-size="20" fill="#c9a961" text-anchor="middle" letter-spacing="6" font-weight="700">MATSURI MEN</text>
+        <text x="200" y="482" font-family="serif" font-size="11" fill="#b22222" text-anchor="middle" letter-spacing="8" font-weight="600">大 人 の ス ピ 活</text>
+      </svg>
+    </div>
+    
+    <div class="about-content">
+      <div class="label">◆ 大人のスピ活 ◆</div>
+      <h3>ABOUT MATSURI MEN</h3>
+      <h2>気軽に、楽しく巡る、<br>大人のための聖地巡礼</h2>
+      <p>わんぱくだった小学5年生の夏休みの寺修行——<br>そこから始まった、神社仏閣とマツリメンの長い物語。</p>
+      <p>生きるため、関わる人一人一人の幸せを想って<br>毎日の参拝を、欠かさない。</p>
+      <p>気づいた時は、祈りそのものが、人生になった。</p>
+      <p>神社に直接足を運べない人にも、<br>映像を通じて神社仏閣の本物の魅力と精神を、<br>届けるチャンネル。</p>
+      
+      <div class="about-stats">
+        <div>
+          <div class="stat-number">200+</div>
+          <div class="stat-label">参拝神社数</div>
+        </div>
+        <div>
+          <div class="stat-number">9.4<span style="font-size:18px">万</span></div>
+          <div class="stat-label">最大再生数</div>
+        </div>
+        <div>
+          <div class="stat-number">1,068</div>
+          <div class="stat-label">登録者数</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spikatsu" id="spikatsu">
+  <div class="spikatsu-container">
+    <div class="spikatsu-mark">◆ MATSURI MEN PHILOSOPHY ◆</div>
+    
+    <h2 class="spikatsu-title">
+      <span class="accent">大人</span>の<span class="accent">スピ活</span>
+    </h2>
+    
+    <div class="spikatsu-divider"></div>
+    
+    <p class="spikatsu-description">
+      「スピ活」とは、スピリチュアル活動の略称。<br>
+      ただし、マツリメンが届けるのは、<br>
+      単なるスピリチュアルではありません。<br><br>
+      気軽な参拝から、<br>
+      本物の信仰、本物の参拝、本物の聖地を求める<br>
+      深い旅まで——<br><br>
+      視聴者と共に歩む、<br>
+      <strong style="color: var(--color-gold); font-weight:700;">敷居は浅く、奥座敷は深い</strong><br>
+      精神性の旅。<br><br>
+      それが、<strong style="color: var(--color-vermillion); font-weight:700; letter-spacing: 0.2em;">大人のスピ活</strong>。
+    </p>
+    
+    <div class="spikatsu-features">
+      <div class="feature-item">
+        <div class="feature-icon">⛩</div>
+        <div class="feature-title">本物の参拝</div>
+        <div class="feature-desc">シリーズ開始から半年で、<br>200ヶ所超の参拝動画配信。<br>リアルに毎日の祈りを継続する<br>マツリメンと、本物の聖地巡礼を。</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">◇</div>
+        <div class="feature-title">深い精神性</div>
+        <div class="feature-desc">神社・仏閣を世界に広めたい。<br>素晴らしい日本の神仏の精神を<br>世界に届けていきたい。</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">○</div>
+        <div class="feature-title">大人の知性</div>
+        <div class="feature-desc">神社仏閣の歴史と物語を、<br>みなさまの視線で<br>幸福を祈りながらお伝えします。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shrines" id="shrines">
+  <div class="section-header">
+    <div class="section-eyebrow">Sacred Sites</div>
+    <h2 class="section-title">神社<span class="vermillion">図鑑</span></h2>
+    <p class="section-subtitle">神様に呼ばれた人しか、辿り着けない聖地たち。<br>マツリメンが厳選した、本物の神社をご紹介します。</p>
+  </div>
+  
+  <div class="shrines-grid">
+    <div class="shrine-card">
+      <div class="shrine-card-bg">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2c2620"/>
+              <stop offset="100%" stop-color="#8b0000"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#g1)"/>
+          <polygon points="0,400 80,200 150,150 220,250 300,180 300,400" fill="#1a1612" opacity="0.8"/>
+          <polygon points="0,400 50,300 120,250 200,320 300,260 300,400" fill="#0a0a0a" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="shrine-card-overlay"></div>
+      <div class="shrine-card-content">
+        <div class="shrine-rank">No. 01 / Hokkaido</div>
+        <div class="shrine-name">太田山神社</div>
+        <div class="shrine-name-en">Ota-yama Shrine</div>
+        <div class="shrine-description">日本一参拝困難と言われる秘境神社。ロープと鎖で岩場を登る、まさに「呼ばれた人だけ」の聖地。</div>
+        <span class="shrine-tag">日本一の試練</span>
+      </div>
+    </div>
+    
+    <div class="shrine-card">
+      <div class="shrine-card-bg">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1a1612"/>
+              <stop offset="100%" stop-color="#4a3f33"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#g2)"/>
+          <rect x="100" y="50" width="100" height="80" fill="#2c2620"/>
+          <polygon points="80,50 200,30 220,50 100,70" fill="#1a1612"/>
+          <rect x="0" y="130" width="300" height="270" fill="#0a0a0a" opacity="0.7"/>
+        </svg>
+      </div>
+      <div class="shrine-card-overlay"></div>
+      <div class="shrine-card-content">
+        <div class="shrine-rank">No. 02 / Tottori</div>
+        <div class="shrine-name">三徳山<br>投入堂</div>
+        <div class="shrine-name-en">Mitokusan Nageiredo</div>
+        <div class="shrine-description">断崖絶壁に建つ国宝。役小角が法力で投げ入れた伝説の修験道の聖地。</div>
+        <span class="shrine-tag">日本一危険な国宝</span>
+      </div>
+    </div>
+    
+    <div class="shrine-card">
+      <div class="shrine-card-bg">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8b0000"/>
+              <stop offset="100%" stop-color="#1a1612"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#g3)"/>
+          <ellipse cx="150" cy="250" rx="100" ry="60" fill="#0a0a0a" opacity="0.7"/>
+          <rect x="130" y="180" width="40" height="70" fill="#b22222" opacity="0.4"/>
+        </svg>
+      </div>
+      <div class="shrine-card-overlay"></div>
+      <div class="shrine-card-content">
+        <div class="shrine-rank">No. 03 / Wakayama</div>
+        <div class="shrine-name">神倉神社</div>
+        <div class="shrine-name-en">Kamikura Shrine</div>
+        <div class="shrine-description">538段の急峻な石段の先にある、神武天皇ゆかりのゴトビキ岩を御神体とする聖地。</div>
+        <span class="shrine-tag">538段の試練</span>
+      </div>
+    </div>
+    
+    <div class="shrine-card">
+      <div class="shrine-card-bg">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#14110d"/>
+              <stop offset="100%" stop-color="#4a3f33"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#g4)"/>
+          <rect x="140" y="100" width="20" height="300" fill="#2c2620"/>
+          <ellipse cx="150" cy="150" rx="80" ry="40" fill="#1a1612" opacity="0.8"/>
+        </svg>
+      </div>
+      <div class="shrine-card-overlay"></div>
+      <div class="shrine-card-content">
+        <div class="shrine-rank">No. 04 / Kumamoto</div>
+        <div class="shrine-name">幣立神宮</div>
+        <div class="shrine-name-en">Heitate Shrine</div>
+        <div class="shrine-description">1万5千年以上の歴史を持つとされる日本最古級の神社。高天原伝説の聖地。</div>
+        <span class="shrine-tag">日本最古級</span>
+      </div>
+    </div>
+    
+    <div class="shrine-card">
+      <div class="shrine-card-bg">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="g5">
+              <stop offset="0%" stop-color="#c9a961" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#0a0a0a"/>
+            </radialGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#g5)"/>
+          <rect x="60" y="80" width="180" height="20" fill="#b22222"/>
+          <rect x="40" y="50" width="220" height="30" fill="#b22222"/>
+          <rect x="90" y="100" width="15" height="200" fill="#b22222"/>
+          <rect x="195" y="100" width="15" height="200" fill="#b22222"/>
+        </svg>
+      </div>
+      <div class="shrine-card-overlay"></div>
+      <div class="shrine-card-content">
+        <div class="shrine-rank">No. 05 / Miyazaki</div>
+        <div class="shrine-name">天岩戸神社</div>
+        <div class="shrine-name-en">Amano-Iwato Shrine</div>
+        <div class="shrine-description">天照大神が隠れた岩戸の伝説の地。日本神話の最高峰、高千穂の聖地。</div>
+        <span class="shrine-tag">神話の聖地</span>
+      </div>
+    </div>
+    
+    <div class="shrine-card">
+      <div class="shrine-card-bg">
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8b0000"/>
+              <stop offset="100%" stop-color="#14110d"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#g6)"/>
+          <rect x="80" y="200" width="140" height="100" fill="#1a1612"/>
+          <polygon points="60,200 240,200 220,170 80,170" fill="#0a0a0a"/>
+        </svg>
+      </div>
+      <div class="shrine-card-overlay"></div>
+      <div class="shrine-card-content">
+        <div class="shrine-rank">No. 06 / Fukuoka</div>
+        <div class="shrine-name">太宰府<br>天満宮</div>
+        <div class="shrine-name-en">Dazaifu Tenmangu</div>
+        <div class="shrine-description">全国12,000以上の天満宮の総本社。学問の神様・菅原道真公を祀る年間1,000万人の聖地。</div>
+        <span class="shrine-tag">学問の総本社</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="videos" id="videos">
+  <div class="section-header">
+    <div class="section-eyebrow">Video Library</div>
+    <h2 class="section-title">動画<span class="vermillion">ライブラリ</span></h2>
+    <p class="section-subtitle">対話と参拝を通じて、聖地の本物の魅力を伝えます。</p>
+  </div>
+  
+  <div class="featured-video">
+    <a href="https://www.youtube.com/@Matsuri_men_spikatsu" target="_blank" style="text-decoration:none;color:inherit;display:block;">
+      <div class="video-thumbnail">
+        <div class="video-views">94,000 <span>VIEWS</span></div>
+        <div class="video-play-overlay">
+          <div class="play-circle">
+            <svg class="play-icon" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </a>
+    
+    <div class="video-info">
+      <h3>FEATURED · 長尺動画</h3>
+      <h2>鳥肌注意…<br>神様に呼ばれた人しか<br>辿り着けない神社5選</h2>
+      <p>マツリメンの代表作。日本各地の「呼ばれた人だけ」の秘境神社を、16分40秒の対話で巡る旅。9.4万回再生突破、10万回達成目前。</p>
+      
+      <div class="video-meta">
+        <div class="meta-item">
+          <span class="meta-label">Length</span>
+          <span class="meta-value">16:40</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Views</span>
+          <span class="meta-value">94,000</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Likes</span>
+          <span class="meta-value">1,152</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="video-series">
+    <div class="series-card">
+      <div class="series-number">01</div>
+      <div class="series-title">神様に呼ばれた人</div>
+      <div class="series-desc">第1弾・長尺版<br>9.4万回再生</div>
+    </div>
+    <div class="series-card">
+      <div class="series-number">02</div>
+      <div class="series-title">第2弾・全5選</div>
+      <div class="series-desc">ショート5本<br>合計18,063回</div>
+    </div>
+    <div class="series-card">
+      <div class="series-number">03</div>
+      <div class="series-title">金運覚醒</div>
+      <div class="series-desc">東京の最強金運神社<br>進行中・全8選</div>
+    </div>
+    <div class="series-card">
+      <div class="series-number">04</div>
+      <div class="series-title">石割神社</div>
+      <div class="series-desc">天岩戸伝説の地<br>全4作シリーズ</div>
+    </div>
+  </div>
+</section>
+
+<section class="philosophy">
+  <div class="philosophy-mark">"</div>
+  <p class="philosophy-quote">
+    「呼ばれる」って、神様が選ぶことじゃない。<br>
+    自分で、<span class="accent">選ぶ</span>こと。<br>
+    歩を、止めなかった人だけが、辿り着く。
+  </p>
+  <div class="philosophy-attribution">— MATSURI MEN PHILOSOPHY</div>
+</section>
+
+<section class="blog" id="blog">
+  <div class="section-header">
+    <div class="section-eyebrow">Latest Stories</div>
+    <h2 class="section-title">参拝<span class="vermillion">記録</span></h2>
+    <p class="section-subtitle">日々の参拝を通じて見えた、神社仏閣の本物の物語。</p>
+  </div>
+  
+  <div class="blog-grid">
+    <article class="blog-card">
+      <div class="blog-image"></div>
+      <div class="blog-content">
+        <div class="blog-date">2026.05.12 · TUE</div>
+        <h3 class="blog-title">太宰府天満宮、天開稲荷、竈門神社——朝の参拝</h3>
+        <p class="blog-excerpt">学問の神様・菅原道真公の総本社、太宰府天満宮。そして、太宰府の奥の院・天開稲荷神社。</p>
+        <div class="blog-read-more">続きを読む →</div>
+      </div>
+    </article>
+    
+    <article class="blog-card">
+      <div class="blog-image"></div>
+      <div class="blog-content">
+        <div class="blog-date">2026.05.11 · MON</div>
+        <h3 class="blog-title">博多最強4社——住吉・警固・筥崎宮・櫛田</h3>
+        <p class="blog-excerpt">博多総鎮守を中心に、全国住吉神社の最古、日本三大八幡宮を巡る。</p>
+        <div class="blog-read-more">続きを読む →</div>
+      </div>
+    </article>
+    
+    <article class="blog-card">
+      <div class="blog-image"></div>
+      <div class="blog-content">
+        <div class="blog-date">2026.05.10 · SAT</div>
+        <h3 class="blog-title">石割神社——403段の試練と、天岩戸伝説の地</h3>
+        <p class="blog-excerpt">山梨・山中湖、古事記の天岩戸伝説の聖地。403段の階段の先にある、高さ15mのご神体。</p>
+        <div class="blog-read-more">続きを読む →</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>大人のスピ活、<br>始めませんか</h2>
+  <p>本物の参拝動画と、神社の物語を毎週お届け。<br>YouTubeチャンネル登録で、聖地巡礼の旅にご一緒に。</p>
+  <a href="https://www.youtube.com/@Matsuri_men_spikatsu" target="_blank" class="cta-button primary">
+    YouTubeで登録 <span class="arrow">→</span>
+  </a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>MATSURI MEN</h3>
+      <div class="footer-tagline">◆ 大人のスピ活 ◆</div>
+      <p>神社仏閣の本物の魅力を世界に届ける、Sacred Japan の公式チャンネル。<br>
+      毎日の参拝、200ヶ所超の経験、そして本物の信仰心で、日本の聖地をお伝えします。</p>
+      <div class="footer-social">
+        <a href="https://www.youtube.com/@Matsuri_men_spikatsu" target="_blank" class="social-link">YT</a>
+        <a href="#" class="social-link">X</a>
+        <a href="#" class="social-link">IG</a>
+      </div>
+    </div>
+    
+    <div class="footer-col">
+      <h4>EXPLORE</h4>
+      <ul>
+        <li><a href="#about">マツリメンとは</a></li>
+        <li><a href="#spikatsu">大人のスピ活</a></li>
+        <li><a href="#shrines">神社図鑑</a></li>
+        <li><a href="#videos">動画ライブラリ</a></li>
+        <li><a href="#blog">参拝記録</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-col">
+      <h4>BUSINESS</h4>
+      <ul>
+        <li><a href="#">法人案件</a></li>
+        <li><a href="#">メディア掲載</a></li>
+        <li><a href="#">講演依頼</a></li>
+        <li><a href="#">取材依頼</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-col">
+      <h4>CONTACT</h4>
+      <ul>
+        <li><a href="#">お問い合わせ</a></li>
+        <li><a href="#">プライバシーポリシー</a></li>
+        <li><a href="#">利用規約</a></li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <div>© 2026 MATSURI MEN · 大人のスピ活 · All Rights Reserved</div>
+    <div>matsurimen.com · Sacred Japan</div>
+  </div>
+</footer>
+
+</body>
+</html>
